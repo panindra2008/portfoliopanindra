@@ -63,11 +63,13 @@ body {
     font-weight: bold;
 }
 
-.profile {
-    font-size: 100px;
-    background: white;
-    padding: 45px;
-    border-radius: 30px;
+.profile img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #6c63ff;
+}
 }
 
 .btn, button {
